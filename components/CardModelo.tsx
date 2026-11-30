@@ -18,6 +18,7 @@ interface CardModeloProps {
   tamanhoImagem?: string;
   logoColor?: string;
   linkCamisa?: string;
+  buttonPhotoClassName: string;
   buttonBuyColor?: string;
   buttonBuyTextColor?: string;
   buttonBuyShadowColor?: string;
@@ -44,6 +45,7 @@ export default function CardModelo({
   tamanhoImagem = "h-auto",
   logoColor = "black",
   linkCamisa = "#pecas",
+  buttonPhotoClassName = "bg-transparent",
   buttonTabsColor = "bg-black",
   buttonBuyColor = "bg-black",
   buttonBuyTextColor = "text-white",
@@ -131,9 +133,9 @@ export default function CardModelo({
         </span>
         <div className="flex gap-5">
           <button
-            className={`${buttonBuyColor} ${buttonBuyTextColor} cursor-pointer z-10 flex w-[15vh] items-center justify-center rounded-sm py-2 transition-all hover:scale-105 hover:shadow-lg lg:mt-5 lg:w-30 ${buttonBuyShadowColor}`}
+            className={`${buttonPhotoClassName} z-10 flex w-[15vh] cursor-pointer items-center justify-center rounded-sm py-2 transition-all hover:scale-105 hover:shadow-lg lg:mt-5 lg:w-30 ${buttonBuyShadowColor}`}
           >
-            Ver Fotos
+            Mais Fotos
           </button>
           <a
             href={linkCamisa}

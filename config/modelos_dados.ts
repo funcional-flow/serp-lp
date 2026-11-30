@@ -13,8 +13,10 @@ export type ModeloConfig = {
   textSecondaryColor: string;
   logoColor: string;
   buttonBuyColor: string;
+  buttonTabsColor: string;
   lineColor: string;
   linkCamisa: string;
+  buttonPhotoClassName: string;
   buttonBuyTextColor: string;
   buttonBuyShadowColor: string;
 };
@@ -37,7 +39,9 @@ export const ModeloSerpBoxy = {
   textColor: "text-white",
   textSecondaryColor: "text-white/70",
   logoColor: "white",
+  buttonPhotoClassName: "bg-transparent text-white outline outline-white",
   buttonBuyColor: "bg-white",
+  buttonTabsColor: "bg-white",
   lineColor: "border-white/25",
   linkCamisa: "/pecas/preta-boxy-serp",
   buttonBuyTextColor: "text-black",
@@ -61,7 +65,9 @@ export const ModeloSerpClassica = {
   textColor: "text-white",
   textSecondaryColor: "text-white/70",
   logoColor: "white",
+  buttonPhotoClassName: "bg-transparent text-white outline outline-white",
   buttonBuyColor: "bg-white",
+  buttonTabsColor: "bg-white",
   lineColor: "border-white/25",
   linkCamisa: "/pecas/preta-boxy-serp",
   buttonBuyTextColor: "text-black",
@@ -83,7 +89,9 @@ export const ModeloSerpRegata = {
   textColor: "text-white",
   textSecondaryColor: "text-white/70",
   logoColor: "white",
+  buttonPhotoClassName: "bg-transparent text-white outline outline-white",
   buttonBuyColor: "bg-white",
+  buttonTabsColor: "bg-white",
   lineColor: "border-white/25",
   linkCamisa: "/pecas/preta-boxy-serp",
   buttonBuyTextColor: "text-black",
@@ -108,7 +116,9 @@ export const ModeloMinimalBoxy = {
   textColor: "text-black",
   textSecondaryColor: "text-black/70",
   logoColor: "black",
+  buttonPhotoClassName: "bg-transparent outline outline-black",
   buttonBuyColor: "bg-black",
+  buttonTabsColor: "bg-black",
   lineColor: "border-black/25",
   linkCamisa: "/pecas/preta-boxy-serp",
   buttonBuyTextColor: "text-white",
@@ -132,7 +142,9 @@ export const ModeloMinimalClassica = {
   textColor: "text-black",
   textSecondaryColor: "text-black/70",
   logoColor: "black",
+  buttonPhotoClassName: "bg-transparent outline outline-black",
   buttonBuyColor: "bg-black",
+  buttonTabsColor: "bg-black",
   lineColor: "border-black/25",
   linkCamisa: "/pecas/preta-boxy-serp",
   buttonBuyTextColor: "text-white",
@@ -156,7 +168,9 @@ export const ModeloMinimalRegata = {
   textColor: "text-black",
   textSecondaryColor: "text-black/70",
   logoColor: "black",
+  buttonPhotoClassName: "bg-transparent outline outline-black",
   buttonBuyColor: "bg-black",
+  buttonTabsColor: "bg-black",
   lineColor: "border-black/25",
   linkCamisa: "/pecas/preta-boxy-serp",
   buttonBuyTextColor: "text-white",
