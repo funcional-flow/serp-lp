@@ -18,11 +18,12 @@ interface CardModeloProps {
   tamanhoImagem?: string;
   logoColor?: string;
   linkCamisa?: string;
-  buttonTextColor?: string;
-  buttonShadowColor?: string;
+  buttonBuyColor?: string;
+  buttonBuyTextColor?: string;
+  buttonBuyShadowColor?: string;
   //   Tabs
   textSecondaryColor?: string;
-  buttonColor?: string;
+  buttonTabsColor?: string;
   lineColor?: string;
   tabsPosition?: "top" | "bottom";
 }
@@ -43,9 +44,10 @@ export default function CardModelo({
   tamanhoImagem = "h-auto",
   logoColor = "black",
   linkCamisa = "#pecas",
-  buttonColor = "bg-black",
-  buttonTextColor = "text-white",
-  buttonShadowColor = "hover:shadow-white/50",
+  buttonTabsColor = "bg-black",
+  buttonBuyColor = "bg-black",
+  buttonBuyTextColor = "text-white",
+  buttonBuyShadowColor = "hover:shadow-white/50",
   lineColor = "border-black/25",
   tabsPosition = "top",
 }: CardModeloProps) {
@@ -64,7 +66,7 @@ export default function CardModelo({
             animation="flip"
             tabsAlign="center"
             tabsPosition={tabsPosition}
-            activeColor={buttonColor}
+            activeColor={buttonTabsColor}
             textColor={textColor}
             textSecondaryColor={textSecondaryColor}
             lineColor={lineColor}
@@ -127,13 +129,20 @@ export default function CardModelo({
         >
           R$ 197,00
         </span>
-        <Link
-          href={linkCamisa}
-          //   target="_blank"
-          className={`${buttonColor} ${buttonTextColor} z-10 flex w-[15vh] items-center justify-center rounded-lg py-2 transition-all hover:scale-105 hover:shadow-lg lg:mt-5 lg:w-30 ${buttonShadowColor}`}
-        >
-          Encomendar
-        </Link>
+        <div className="flex gap-5">
+          <button
+            className={`${buttonBuyColor} ${buttonBuyTextColor} cursor-pointer z-10 flex w-[15vh] items-center justify-center rounded-sm py-2 transition-all hover:scale-105 hover:shadow-lg lg:mt-5 lg:w-30 ${buttonBuyShadowColor}`}
+          >
+            Ver Fotos
+          </button>
+          <a
+            href={linkCamisa}
+            //   target="_blank"
+            className={`${buttonBuyColor} ${buttonBuyTextColor} z-10 flex w-[15vh] items-center justify-center rounded-sm py-2 transition-all hover:scale-105 hover:shadow-lg lg:mt-5 lg:w-30 ${buttonBuyShadowColor}`}
+          >
+            Encomendar
+          </a>
+        </div>
       </div>
     </div>
   );

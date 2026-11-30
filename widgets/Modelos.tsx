@@ -35,11 +35,11 @@ export default function Modelos({
             textColor={boxy.textColor}
             textSecondaryColor={boxy.textSecondaryColor}
             logoColor={boxy.logoColor}
-            buttonColor={boxy.buttonColor}
+            buttonBuyColor={boxy.buttonBuyColor}
             lineColor={boxy.lineColor}
             linkCamisa={boxy.linkCamisa}
-            buttonTextColor={boxy.buttonTextColor}
-            buttonShadowColor={boxy.buttonShadowColor}
+            buttonBuyTextColor={boxy.buttonBuyTextColor}
+            buttonBuyShadowColor={boxy.buttonBuyShadowColor}
             // tabsPosition="bottom"
           />
         </div>
@@ -65,11 +65,11 @@ export default function Modelos({
             textColor={classica.textColor}
             textSecondaryColor={classica.textSecondaryColor}
             logoColor={classica.logoColor}
-            buttonColor={classica.buttonColor}
+            buttonBuyColor={classica.buttonBuyColor}
             lineColor={classica.lineColor}
             linkCamisa={classica.linkCamisa}
-            buttonTextColor={classica.buttonTextColor}
-            buttonShadowColor={classica.buttonShadowColor}
+            buttonBuyTextColor={classica.buttonBuyTextColor}
+            buttonBuyShadowColor={classica.buttonBuyShadowColor}
             // tabsPosition="bottom"
           />
         </div>
@@ -95,11 +95,11 @@ export default function Modelos({
             textColor={regata.textColor}
             textSecondaryColor={regata.textSecondaryColor}
             logoColor={regata.logoColor}
-            buttonColor={regata.buttonColor}
+            buttonBuyColor={regata.buttonBuyColor}
             lineColor={regata.lineColor}
             linkCamisa={regata.linkCamisa}
-            buttonTextColor={regata.buttonTextColor}
-            buttonShadowColor={regata.buttonShadowColor}
+            buttonBuyTextColor={regata.buttonBuyTextColor}
+            buttonBuyShadowColor={regata.buttonBuyShadowColor}
             // tabsPosition="bottom"
           />
         </div>
